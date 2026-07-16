@@ -2,12 +2,12 @@ const data = [
   {
     "img": "img001.png",
     "jp": "父はもう自分の車を洗い終えました。",
-    "en": "My father has washed his car."
+    "en": "My father has already washed his car."
   },
   {
     "img": "img002.png",
-    "jp": "私はもうその教科書を買いました。",
-    "en": "I’ve bought the textbook."
+    "jp": "私はまだその教科書を買っていません。",
+    "en": "I haven't bought the textbook yet."
   },
   {
     "img": "img003.png",
